@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+.expo-test-bundle/
+dist/
+web-build/
+*.tsbuildinfo
+.git/
+android/
+ios/
